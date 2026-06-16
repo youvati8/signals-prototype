@@ -1,0 +1,1 @@
+UPDATE auth.users SET email = 'admin@bluedots.com', raw_user_meta_data = jsonb_set(coalesce(raw_user_meta_data, '{}'::jsonb), '{email}', '"admin@bluedots.com"') WHERE email = 'admin@browndots.com';

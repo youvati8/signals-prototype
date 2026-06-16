@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Authenticated read msme_dots" ON public.msme_dots; CREATE POLICY "Public read msme_dots" ON public.msme_dots FOR SELECT TO anon, authenticated USING (true);

@@ -1,0 +1,4 @@
+ALTER TABLE public.provider_dots
+  ADD COLUMN IF NOT EXISTS address TEXT,
+  ADD COLUMN IF NOT EXISTS notes TEXT,
+  ADD COLUMN IF NOT EXISTS source TEXT;
